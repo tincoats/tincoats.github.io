@@ -1,0 +1,1 @@
+import{t as e}from"./default.vertex-D8AUrg48.js";export{e as defaultVertexShader};

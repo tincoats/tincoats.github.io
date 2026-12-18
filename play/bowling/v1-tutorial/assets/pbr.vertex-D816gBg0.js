@@ -1,0 +1,1 @@
+import{t as e}from"./pbr.vertex-Cwqvpx8K.js";export{e as pbrVertexShaderWGSL};

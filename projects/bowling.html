@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ten-Pin Bowling Game | Babylon.js &amp; Havok Tutorial | Ian Scott</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/version-switcher.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">ianscott.co.uk <span>Babylon.js &amp; 3D Web</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Projects</a>
+        <a href="./mars-walker.html">Mars Walker</a>
+        <a href="./walk-around-collecting.html">Walk Around</a>
+        <a href="./bowling.html" aria-current="page">Bowling</a>
+        <a href="./retargeting.html">Retargeting</a>
+        <a href="https://github.com/tincoats" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@ianscott888" target="_blank" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <div class="breadcrumb"><a href="../index.html">Projects</a> / Ten-Pin Bowling</div>
+      <h1>Ten-Pin Bowling Game</h1>
+      <p>Rigid-body physics ten-pin bowling built with Babylon.js 9 and Havok WebAssembly physics—playable below alongside the tutorial video or at 100% full screen on touch devices.</p>
+    </section>
+
+    <section class="player-shell" aria-label="Interactive 3D Bowling Game">
+      <div class="player-toolbar">
+        <div class="version-tabs" role="tablist">
+          <button class="version-tab active" role="tab" aria-selected="true"
+            data-version-id="v1-tutorial"
+            data-play-url="../play/bowling/v1-tutorial/"
+            data-summary="<strong>Active Build — v1 (YouTube Tutorial Build):</strong> Babylon.js 9.9 + Havok Physics rigid-body ten-pin bowling.">
+            v1 — YouTube Tutorial Build
+          </button>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="reload-btn" type="button">↻ Reload</button>
+          <a class="btn btn-gold" id="fullscreen-link" href="../play/bowling/v1-tutorial/">⛶ Play 100% Full Screen (Touch)</a>
+        </div>
+      </div>
+      <div class="version-banner" id="version-summary">
+        <strong>Active Build — v1 (YouTube Tutorial Build):</strong> Babylon.js 9.9 + Havok Physics rigid-body ten-pin bowling.
+      </div>
+      <div class="iframe-wrap">
+        <iframe id="game-frame" src="../play/bowling/v1-tutorial/" title="Ten-Pin Bowling 3D Game" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <div class="info-grid">
+      <div class="panel">
+        <h2>How to Play &amp; Project Notes</h2>
+        <ul>
+          <li><strong>Position the ball:</strong> Move the mouse or drag on a touchscreen left and right across the lane.</li>
+          <li><strong>Bowl:</strong> Flick / swipe upward with the mouse or finger to send the ball down the alley into the pins.</li>
+        </ul>
+        <p>
+          This project explores rigid-body collisions, mass, friction, and impulse forces in Babylon.js using the Havok physics plugin, loosely inspired by the official
+          <a href="https://doc.babylonjs.com/guidedLearning/workshop/Bowling/" target="_blank" rel="noopener">Babylon.js Bowling Workshop guide</a>.
+        </p>
+        <div class="btn-row" style="margin-top:16px">
+          <a class="btn btn-primary" href="https://github.com/tincoats/bowling" target="_blank" rel="noopener">View Source on GitHub</a>
+          <a class="btn" href="https://doc.babylonjs.com/guidedLearning/workshop/Bowling/" target="_blank" rel="noopener">Babylon.js Bowling Guide</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>YouTube Tutorial Video</h2>
+        <p>Watch the companion walkthrough covering how the bowling lane, skittle models, and Havok physics interactions were put together:</p>
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/rrVvoPNZ3Rg" title="Ten-pin Bowling Game Made With Babylon.js and Havok Physics" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ian Scott. Hosted on GitHub Pages.</span>
+      <span><a href="../index.html">← Back to All Projects</a></span>
+    </div>
+  </footer>
+</body>
+</html>

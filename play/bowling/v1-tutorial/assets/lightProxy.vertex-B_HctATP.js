@@ -1,0 +1,1 @@
+import{t as e}from"./lightProxy.vertex-DiInDfyX.js";export{e as lightProxyVertexShader};

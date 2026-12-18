@@ -1,0 +1,1 @@
+import{t as e}from"./particles.fragment-BeJj0Nk_.js";export{e as particlesPixelShaderWGSL};

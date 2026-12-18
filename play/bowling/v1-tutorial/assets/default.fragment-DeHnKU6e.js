@@ -1,0 +1,1 @@
+import{t as e}from"./default.fragment-CgeXq8LC.js";export{e as defaultPixelShader};

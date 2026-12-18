@@ -1,0 +1,1 @@
+import{t as e}from"./openpbrMaterialLoadingAdapter-D_5QAV30.js";export{e as OpenPBRMaterialLoadingAdapter};

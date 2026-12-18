@@ -1,0 +1,1 @@
+import{t as e}from"./openpbr.fragment-CVbSLeC_.js";export{e as openpbrPixelShaderWGSL};

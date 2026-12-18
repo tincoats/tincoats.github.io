@@ -1,0 +1,1 @@
+import{t as e}from"./default.vertex-DVE2rzRR.js";export{e as defaultVertexShaderWGSL};

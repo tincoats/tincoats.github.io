@@ -1,0 +1,1 @@
+import{t as e}from"./default.fragment-DidjvE45.js";export{e as defaultPixelShaderWGSL};

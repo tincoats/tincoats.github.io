@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animation Retargeting &amp; Multiple Animations | Babylon.js Demo | Ian Scott</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/version-switcher.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">ianscott.co.uk <span>Babylon.js &amp; 3D Web</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Projects</a>
+        <a href="./mars-walker.html">Mars Walker</a>
+        <a href="./walk-around-collecting.html">Walk Around</a>
+        <a href="./bowling.html">Bowling</a>
+        <a href="./retargeting.html" aria-current="page">Retargeting</a>
+        <a href="https://github.com/tincoats" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@ianscott888" target="_blank" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <div class="breadcrumb"><a href="../index.html">Projects</a> / Animation Retargeting</div>
+      <h1>Animation Retargeting &amp; Character Animations</h1>
+      <p>Live Babylon.js 9 demo and developer resource links for retargeting skeletal animations onto custom glTF characters and testing multiple Mixamo animation clips.</p>
+    </section>
+
+    <section class="player-shell" aria-label="Interactive Animation Retargeting Demo">
+      <div class="player-toolbar">
+        <div class="version-tabs" role="tablist">
+          <button class="version-tab active" role="tab" aria-selected="true"
+            data-version-id="v1-demo"
+            data-play-url="../play/retargeting/v1-demo/"
+            data-summary="<strong>Active Build — v1 Demo:</strong> Babylon.js 9.19 live skeletal animation retargeting example.">
+            v1 — Live Retargeting Demo
+          </button>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="reload-btn" type="button">↻ Reload</button>
+          <a class="btn btn-gold" id="fullscreen-link" href="../play/retargeting/v1-demo/">⛶ Open 100% Full Screen</a>
+        </div>
+      </div>
+      <div class="version-banner" id="version-summary">
+        <strong>Active Build — v1 Demo:</strong> Babylon.js 9.19 live skeletal animation retargeting example.
+      </div>
+      <div class="iframe-wrap">
+        <iframe id="game-frame" src="../play/retargeting/v1-demo/" title="Babylon.js Animation Retargeting Demo" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <div class="info-grid">
+      <div class="panel">
+        <h2>Playground &amp; Test Model URLs</h2>
+        <p>Open the Babylon.js Animation Retargeting Playground app and copy-paste any of the raw <code>.glb</code> URLs below to test retargeting directly in the browser:</p>
+        <div class="btn-row" style="margin-bottom:14px">
+          <a class="btn btn-primary" href="https://playground.babylonjs.com/#K1QFZD#2" target="_blank" rel="noopener">Open Babylon.js Playground (#K1QFZD#2)</a>
+          <a class="btn" href="https://github.com/tincoats/retargeting" target="_blank" rel="noopener">GitHub Repository</a>
+        </div>
+        <code class="code-pill">https://raw.githubusercontent.com/tincoats/retargeting/main/src/assets/YbotTest.glb</code>
+        <code class="code-pill">https://raw.githubusercontent.com/tincoats/retargeting/main/src/assets/jogTest.glb</code>
+        <code class="code-pill">https://raw.githubusercontent.com/tincoats/retargeting/main/src/assets/Ybot13e.glb</code>
+      </div>
+
+      <div class="panel">
+        <h2>Reference Links &amp; Tools</h2>
+        <ul>
+          <li><a href="https://github.com/tincoats/retargeting" target="_blank" rel="noopener">tincoats/retargeting on GitHub</a> — Full demo source code and sample assets.</li>
+          <li><a href="https://doc.babylonjs.com/features/featuresDeepDive/animation/animationRetargeting/" target="_blank" rel="noopener">Babylon.js Animation Retargeting Documentation</a> — Official deep-dive guide.</li>
+          <li><a href="https://www.mixamo.com/" target="_blank" rel="noopener">Adobe Mixamo</a> — Rigging and exporting character animation clips.</li>
+          <li><a href="https://sandbox.babylonjs.com/" target="_blank" rel="noopener">Babylon.js Sandbox</a> — Drag-and-drop inspector for previewing characters with multiple animations.</li>
+          <li><a href="https://www.youtube.com/@ianscott888" target="_blank" rel="noopener">YouTube (@ianscott888)</a> — Character animation and retargeting tutorials.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ian Scott. Hosted on GitHub Pages.</span>
+      <span><a href="../index.html">← Back to All Projects</a></span>
+    </div>
+  </footer>
+</body>
+</html>

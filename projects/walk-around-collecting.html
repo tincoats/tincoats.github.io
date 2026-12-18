@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Walk Around Collecting Game | Notes, Tutorial &amp; Builds | Ian Scott</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/version-switcher.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">ianscott.co.uk <span>Babylon.js &amp; 3D Web</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Projects</a>
+        <a href="./mars-walker.html">Mars Walker</a>
+        <a href="./walk-around-collecting.html" aria-current="page">Walk Around</a>
+        <a href="./bowling.html">Bowling</a>
+        <a href="./retargeting.html">Retargeting</a>
+        <a href="https://github.com/tincoats" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@ianscott888" target="_blank" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <div class="breadcrumb"><a href="../index.html">Projects</a> / Walk Around Collecting</div>
+      <h1>Walk Around Collecting Game</h1>
+      <p>A multi-level 3D exploration and coin-collection game showing its progression from the original JavaScript &amp; Sketchfab tutorial release through an on-screen touch joystick build to a full TypeScript &amp; Havok Physics V2 upgrade.</p>
+    </section>
+
+    <section class="player-shell" aria-label="Interactive 3D Game Player">
+      <div class="player-toolbar">
+        <div class="version-tabs" role="tablist" aria-label="Select Build Version">
+          <button class="version-tab active" role="tab" aria-selected="true"
+            data-version-id="v2-havok-typescript"
+            data-play-url="../play/walk-around/v2-havok-typescript/"
+            data-summary="<strong>Active Build — v2 (Latest):</strong> TypeScript + Havok Physics V2 upgrade with Tin Man character, 3 camera views (keys 1/2/3), touch joystick, and 3 levels.">
+            v2 — Tin Man + Havok TS (Latest)
+          </button>
+          <button class="version-tab" role="tab" aria-selected="false"
+            data-version-id="v2a-virtual-joystick"
+            data-play-url="../play/walk-around/v2a-virtual-joystick/"
+            data-summary="<strong>Active Build — v2a (Touch Joystick):</strong> Intermediate JavaScript build adding an on-screen pointer/touch virtual joystick to the original character.">
+            v2a — Virtual Joystick Build
+          </button>
+          <button class="version-tab" role="tab" aria-selected="false"
+            data-version-id="v1-majd"
+            data-play-url="../play/walk-around/v1-majd/"
+            data-summary="<strong>Active Build — v1 (YouTube Tutorial Build):</strong> Original JavaScript release featured in the March 2026 'Making A 3D Game Using Babylon.js' YouTube video.">
+            v1 — Original Tutorial Build
+          </button>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="reload-btn" type="button">↻ Reload</button>
+          <a class="btn btn-gold" id="fullscreen-link" href="../play/walk-around/v2-havok-typescript/">⛶ Play 100% Full Screen (Touch)</a>
+        </div>
+      </div>
+      <div class="version-banner" id="version-summary">
+        <strong>Active Build — v2 (Latest):</strong> TypeScript + Havok Physics V2 upgrade with Tin Man character, 3 camera views (keys 1/2/3), touch joystick, and 3 levels.
+      </div>
+      <div class="iframe-wrap">
+        <iframe id="game-frame" src="../play/walk-around/v2-havok-typescript/" title="Walk Around Collecting 3D Game" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <div class="info-grid">
+      <div class="panel">
+        <h2>Controls &amp; Level Progression</h2>
+        <p>Collect every coin in each environment to advance automatically after three seconds across three levels: an outdoor woodland, a procedural cottage with animated rising chimney smoke, and a spotlighted indoor art gallery.</p>
+        <ul>
+          <li><strong>W / S or Up / Down arrows:</strong> Walk forward and backward.</li>
+          <li><strong>A / D or Left / Right arrows:</strong> Turn left and right.</li>
+          <li><strong>Hold Shift:</strong> Run.</li>
+          <li><strong>1 / 2 / 3 (v2):</strong> Switch between Third-Person, First-Person, and Top-Down cameras.</li>
+          <li><strong>I:</strong> Toggle the in-game instructions overlay.</li>
+          <li><strong>On-screen joystick (v2 &amp; v2a):</strong> Drag with touch or mouse to walk and turn.</li>
+        </ul>
+
+        <h3>Credits &amp; Model Licences</h3>
+        <p>3D models sourced from <a href="https://sketchfab.com/feed" target="_blank" rel="noopener">Sketchfab</a> (plus custom Tin Man Mixamo character in v2):</p>
+        <ul>
+          <li><strong>Boy Model (v1 &amp; v2a):</strong> Created by saadajaj35 (<a href="../assets/license-Majd-the-Boy.txt" target="_blank" rel="noopener">license-Majd-the-Boy.txt</a>).</li>
+          <li><strong>Rocks Model:</strong> Created by Michael Hooper (<a href="../assets/license-rocks.txt" target="_blank" rel="noopener">license-rocks.txt</a>).</li>
+          <li><strong>Coin Model:</strong> Created by BarracudaByte (<a href="../assets/license-coin.txt" target="_blank" rel="noopener">license-coin.txt</a>).</li>
+          <li><strong>Tree Model:</strong> Created by daniel.2U (<a href="../assets/license-tree.txt" target="_blank" rel="noopener">license-tree.txt</a>).</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h2>YouTube Overview &amp; Repositories</h2>
+        <div class="btn-row" style="margin-bottom:12px">
+          <a class="btn btn-primary" href="https://github.com/tincoats/walk-around-collecting-game-v2" target="_blank" rel="noopener">GitHub (v2 TS/Havok)</a>
+          <a class="btn" href="https://github.com/tincoats/walk-around-collecting-game-v1b" target="_blank" rel="noopener">GitHub (v1b JS)</a>
+        </div>
+
+        <table class="versions-table">
+          <thead>
+            <tr><th>Build</th><th>Engine / Stack</th><th>Full Screen</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>v2</strong> <em>(Latest)</em></td>
+              <td>Babylon.js 8 · TypeScript · Havok Physics V2 · Tin Man</td>
+              <td><a href="../play/walk-around/v2-havok-typescript/">Launch ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>v2a</strong></td>
+              <td>Babylon.js 8.49 · JavaScript · Touch Virtual Joystick</td>
+              <td><a href="../play/walk-around/v2a-virtual-joystick/">Launch ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>v1</strong></td>
+              <td>Babylon.js 8.27 · JavaScript · Original YouTube Build</td>
+              <td><a href="../play/walk-around/v1-majd/">Launch ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3 style="margin-top:20px">Video: Making A 3D Game Using Babylon.js</h3>
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/O6RLs8tWAt0" title="Making A 3D Game Using Babylon.js" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ian Scott. Hosted on GitHub Pages.</span>
+      <span><a href="../index.html">← Back to All Projects</a></span>
+    </div>
+  </footer>
+</body>
+</html>

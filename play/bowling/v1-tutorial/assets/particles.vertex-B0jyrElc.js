@@ -1,0 +1,1 @@
+import{t as e}from"./particles.vertex-cW_bsk-i.js";export{e as particlesVertexShaderWGSL};

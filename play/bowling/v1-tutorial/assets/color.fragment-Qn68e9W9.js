@@ -1,0 +1,1 @@
+import{t as e}from"./color.fragment-D_1ajfmk.js";export{e as colorPixelShaderWGSL};

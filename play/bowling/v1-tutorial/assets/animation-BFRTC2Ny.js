@@ -1,0 +1,1 @@
+import{i as e}from"./animation.pure-3Ancpegj.js";e();

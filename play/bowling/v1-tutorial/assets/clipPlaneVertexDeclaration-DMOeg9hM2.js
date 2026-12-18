@@ -1,0 +1,1 @@
+import{t as e}from"./clipPlaneVertexDeclaration-CAg6OFbU2.js";export{e as clipPlaneVertexDeclarationWGSL};

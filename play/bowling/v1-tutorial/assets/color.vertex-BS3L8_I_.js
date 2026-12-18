@@ -1,0 +1,1 @@
+import{t as e}from"./color.vertex-6g2_k_b4.js";export{e as colorVertexShaderWGSL};

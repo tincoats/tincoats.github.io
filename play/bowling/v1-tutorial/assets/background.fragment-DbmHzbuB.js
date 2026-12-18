@@ -1,0 +1,1 @@
+import{t as e}from"./background.fragment-CzSQvrKW.js";export{e as backgroundPixelShaderWGSL};

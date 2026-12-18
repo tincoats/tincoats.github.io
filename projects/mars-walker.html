@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mars Walker | Notes, Builds &amp; Full-Screen Play | Ian Scott</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/version-switcher.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">ianscott.co.uk <span>Babylon.js &amp; 3D Web</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Projects</a>
+        <a href="./mars-walker.html" aria-current="page">Mars Walker</a>
+        <a href="./walk-around-collecting.html">Walk Around</a>
+        <a href="./bowling.html">Bowling</a>
+        <a href="./retargeting.html">Retargeting</a>
+        <a href="https://github.com/tincoats" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@ianscott888" target="_blank" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <div class="breadcrumb"><a href="../index.html">Projects</a> / Mars Walker</div>
+      <h1>Mars Walker</h1>
+      <p>Walk and run an animated character across real streamed NASA Curiosity Rover terrain at Dingo Gap under Martian gravity (3.71 m/s²), or switch into three offline procedural Earth landscapes with independent collectible coin hunts.</p>
+    </section>
+
+    <section class="player-shell" aria-label="Interactive 3D Game Player">
+      <div class="player-toolbar">
+        <div class="version-tabs" role="tablist" aria-label="Select Build Version">
+          <button class="version-tab active" role="tab" aria-selected="true"
+            data-version-id="v1.1-four-landscapes"
+            data-play-url="../play/mars-walker/v1.1-four-landscapes/"
+            data-summary="<strong>Active Build — v1.1 (Latest):</strong> Mars + City, Suburbs &amp; Countryside with persistent 3-coin scavenger hunts in all four worlds.">
+            v1.1 — Four Landscapes &amp; Coins (Latest)
+          </button>
+          <button class="version-tab" role="tab" aria-selected="false"
+            data-version-id="v1.0-mars-only"
+            data-play-url="../play/mars-walker/v1.0-mars-only/"
+            data-summary="<strong>Active Build — v1.0 (Initial Release):</strong> Original Mars Dingo Gap terrain exploration build prior to coins and procedural Earth worlds.">
+            v1.0 — Mars Surface Only
+          </button>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="reload-btn" type="button">↻ Reload</button>
+          <a class="btn btn-gold" id="fullscreen-link" href="../play/mars-walker/v1.1-four-landscapes/">⛶ Play 100% Full Screen (Touch)</a>
+        </div>
+      </div>
+      <div class="version-banner" id="version-summary">
+        <strong>Active Build — v1.1 (Latest):</strong> Mars + City, Suburbs &amp; Countryside with persistent 3-coin scavenger hunts in all four worlds.
+      </div>
+      <div class="iframe-wrap">
+        <iframe id="game-frame" src="../play/mars-walker/v1.1-four-landscapes/" title="Mars Walker 3D Game" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <div class="info-grid">
+      <div class="panel">
+        <h2>Project Notes &amp; Controls</h2>
+        <p>
+          On Mars, terrain is streamed over the internet from NASA's Mars Science Laboratory Dingo Gap 3D Tileset, and static Havok triangle-mesh colliders dynamically attach and dispose as Levels of Detail refine. Wait for the <em>Landing complete</em> prompt before walking.
+        </p>
+        <h3>Desktop &amp; Touch Controls</h3>
+        <ul>
+          <li><strong>W / A / S / D or Arrow keys:</strong> Walk relative to the camera's view angle.</li>
+          <li><strong>Hold Shift:</strong> Run (4 m/s).</li>
+          <li><strong>Mouse left-drag / wheel:</strong> Orbit camera and zoom.</li>
+          <li><strong>R or Return button:</strong> Teleport back to the landscape's starting point (keeps collected coins).</li>
+          <li><strong>Touch — 1 finger:</strong> Drag at least 22 px in any direction to walk; hold for 1 second to run; lift to stop.</li>
+          <li><strong>Touch — 2 fingers:</strong> Drag to orbit camera; pinch to zoom.</li>
+        </ul>
+
+        <h3>Direct Landscape Links (Full-Screen Touch View)</h3>
+        <ul>
+          <li><a href="../play/mars-walker/v1.1-four-landscapes/?landscape=mars">Mars — Dingo Gap (Streamed NASA 3D Tiles)</a></li>
+          <li><a href="../play/mars-walker/v1.1-four-landscapes/?landscape=city">Procedural City (Offline, 18 m Street Grid)</a></li>
+          <li><a href="../play/mars-walker/v1.1-four-landscapes/?landscape=suburbs">Procedural Suburbs (Offline, Houses &amp; Trees)</a></li>
+          <li><a href="../play/mars-walker/v1.1-four-landscapes/?landscape=countryside">Procedural Countryside (Offline, Rolling Hills &amp; Pond)</a></li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h2>Source Code &amp; Build Archive</h2>
+        <div class="btn-row" style="margin-bottom:14px">
+          <a class="btn btn-primary" href="https://github.com/tincoats/Walking-on-Mars" target="_blank" rel="noopener">GitHub Repository</a>
+          <a class="btn" href="https://www.youtube.com/@ianscott888" target="_blank" rel="noopener">YouTube Channel</a>
+        </div>
+
+        <table class="versions-table">
+          <thead>
+            <tr><th>Version</th><th>Highlights</th><th>Full Screen</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>v1.1</strong> <em>(Latest)</em></td>
+              <td>Mars + City, Suburbs &amp; Countryside, 4 independent coin hunts</td>
+              <td><a href="../play/mars-walker/v1.1-four-landscapes/">Launch ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>v1.0</strong></td>
+              <td>Initial Mars Dingo Gap exploration build (commit <code>384e736</code>)</td>
+              <td><a href="../play/mars-walker/v1.0-mars-only/">Launch ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3 style="margin-top:20px">Credits &amp; Licences</h3>
+        <ul>
+          <li><strong>Terrain:</strong> NASA-AMMOS <a href="https://github.com/NASA-AMMOS/3DTilesSampleData" target="_blank" rel="noopener">3DTilesSampleData</a> (Mars Science Laboratory / JPL-Caltech).</li>
+          <li><strong>Coin Model:</strong> <a href="https://sketchfab.com/3d-models/stylized-coin-8cd6f95c44994ed5944a42892d0ffc10" target="_blank" rel="noopener">Stylized Coin by BarracudaByte</a> (CC BY 4.0).</li>
+          <li><strong>Tech Stack:</strong> Babylon.js 9, Havok WebAssembly Physics, 3DTilesRendererJS, TypeScript &amp; Vite.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ian Scott. Hosted on GitHub Pages.</span>
+      <span><a href="../index.html">← Back to All Projects</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{t as e}from"./openpbr.fragment-DR5XfHxY.js";export{e as openpbrPixelShader};

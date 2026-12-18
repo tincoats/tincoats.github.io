@@ -1,0 +1,1 @@
+import{t as e}from"./pbr.vertex-BDPk-Sef.js";export{e as pbrVertexShader};

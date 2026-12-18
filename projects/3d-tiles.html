@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mars 3D Tiles Viewer | NASA Dingo Gap &amp; Babylon.js | Ian Scott</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/version-switcher.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">ianscott.co.uk <span>Babylon.js &amp; 3D Web</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Projects</a>
+        <a href="./mars-walker.html">Mars Walker</a>
+        <a href="./walk-around-collecting.html">Walk Around</a>
+        <a href="./bowling.html">Bowling</a>
+        <a href="./retargeting.html">Retargeting</a>
+        <a href="https://github.com/tincoats" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@ianscott888" target="_blank" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <div class="breadcrumb"><a href="../index.html">Projects</a> / Mars 3D Tiles Viewer</div>
+      <h1>Mars 3D Tiles Viewer</h1>
+      <p>A concise 72-line Babylon.js 9 reference app that streams NASA's Mars Science Laboratory Dingo Gap 3D Tileset—the technical prototype that evolved into <a href="./mars-walker.html">Mars Walker</a>.</p>
+    </section>
+
+    <section class="player-shell" aria-label="Interactive Mars 3D Tiles Viewer">
+      <div class="player-toolbar">
+        <div class="version-tabs" role="tablist">
+          <button class="version-tab active" role="tab" aria-selected="true"
+            data-version-id="v1.0-mars-demo"
+            data-play-url="../play/3d-tiles/v1.0-mars-demo/"
+            data-summary="<strong>Active Build — v1.0:</strong> Streamed NASA Dingo Gap 3D Tiles with orbit camera &amp; lil-gui telemetry.">
+            v1.0 — Mars 3D Tiles Demo
+          </button>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="reload-btn" type="button">↻ Reload</button>
+          <a class="btn btn-gold" id="fullscreen-link" href="../play/3d-tiles/v1.0-mars-demo/">⛶ Open 100% Full Screen</a>
+        </div>
+      </div>
+      <div class="version-banner" id="version-summary">
+        <strong>Active Build — v1.0:</strong> Streamed NASA Dingo Gap 3D Tiles with orbit camera &amp; lil-gui telemetry.
+      </div>
+      <div class="iframe-wrap">
+        <iframe id="game-frame" src="../play/3d-tiles/v1.0-mars-demo/" title="Mars 3D Tiles Viewer" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <div class="info-grid">
+      <div class="panel">
+        <h2>Technical Notes &amp; Camera Controls</h2>
+        <ul>
+          <li><strong>Orbit / Zoom / Pan:</strong> Left-drag to orbit around Dingo Gap, scroll wheel (or pinch) to zoom in and trigger higher-detail tile downloads, right-drag to pan.</li>
+          <li><strong>lil-gui Panel:</strong> Pause/resume tile fetching and watch the live count of visible terrain tiles change with zoom level.</li>
+          <li><strong>Key Setup Details:</strong> Enables <code>useLargeWorldRendering: true</code> on the Babylon engine, switches the scene to right-handed coordinates, and rotates the 3D Tiles group +90° on X to match Babylon's Y-up axis.</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h2>Source &amp; Evolution</h2>
+        <div class="btn-row" style="margin-bottom:14px">
+          <a class="btn btn-primary" href="https://github.com/tincoats/3Dtiles" target="_blank" rel="noopener">GitHub Repository (tincoats/3Dtiles)</a>
+          <a class="btn" href="./mars-walker.html">Play Mars Walker →</a>
+        </div>
+        <p>
+          Terrain dataset courtesy of NASA-AMMOS (<a href="https://github.com/NASA-AMMOS/3DTilesSampleData" target="_blank" rel="noopener">3DTilesSampleData</a>) rendered via <code>3d-tiles-renderer/babylonjs</code>.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ian Scott. Hosted on GitHub Pages.</span>
+      <span><a href="../index.html">← Back to All Projects</a></span>
+    </div>
+  </footer>
+</body>
+</html>

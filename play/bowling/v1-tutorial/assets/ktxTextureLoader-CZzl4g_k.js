@@ -1,0 +1,1 @@
+import{t as e}from"./ktxTextureLoader-DtwmPE7s.js";export{e as _KTXTextureLoader};

@@ -1,0 +1,1 @@
+import{t as e}from"./openpbr.vertex-rVPoRHPB.js";export{e as openpbrVertexShaderWGSL};
